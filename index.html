@@ -264,8 +264,8 @@ function phaseOf(tache){
 // Connexion a la base Supabase DEDIEE a At-Takafulia (projet separe de MAE). La cle "anon" est publique par
 // conception (elle est protegee par les regles RLS cote serveur, pas par
 // son secret) donc il n'y a pas de risque a la laisser ici.
-const SUPABASE_URL = 'COLLER_ICI_URL_DU_PROJET_SUPABASE';
-const SUPABASE_ANON_KEY = 'COLLER_ICI_CLE_PUBLIQUE_ANON';
+const SUPABASE_URL = 'https://hqwnknqkcprdalagzenh.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_BGaqW3wHPwU7oUsRW8jKVA__DyHqbgX';
 const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
   auth: {
     // Session conservee uniquement le temps de l'onglet : fermer le
